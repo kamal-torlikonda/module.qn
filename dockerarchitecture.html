@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Docker Architecture</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Docker Architecture</h1>
+
+<div class="answer-box">
+
+<h2>Docker Architecture Diagram</h2>
+
+<br>
+
+<img 
+src="https://media.geeksforgeeks.org/wp-content/uploads/20221205115118/Architecture-of-Docker.png"
+width="100%"
+style="
+border-radius:15px;
+box-shadow:0 0 15px black;
+background:white;
+padding:10px;
+">
+
+<br><br>
+
+<h2>Architecture Flow</h2>
+
+<p>
+Docker Client → Docker Daemon → Docker Images → Docker Containers
+</p>
+
+<br>
+
+<p>
+Docker architecture consists of the following components:
+</p>
+
+<br>
+
+<h2>a) Docker Client</h2>
+
+<p>
+Used to interact with Docker using commands like:
+</p>
+
+<ul>
+<li>docker build</li>
+<li>docker run</li>
+<li>docker pull</li>
+</ul>
+
+<br>
+
+<h2>b) Docker Host</h2>
+
+<p>
+The system where Docker containers run.
+</p>
+
+<br>
+
+<h2>c) Docker Daemon</h2>
+
+<p>
+Background service that manages:
+</p>
+
+<ul>
+<li>Images</li>
+<li>Containers</li>
+<li>Networks</li>
+<li>Storage</li>
+</ul>
+
+<br>
+
+<h2>d) Docker Images</h2>
+
+<p>
+Read-only templates used to create containers.
+</p>
+
+<br>
+
+<h2>e) Docker Containers</h2>
+
+<p>
+Running instances of Docker images.
+</p>
+
+<br>
+
+<h2>f) Docker Registry</h2>
+
+<p>
+Stores Docker images online.
+</p>
+
+<p>
+Example: Docker Hub
+</p>
+
+</div>
+
+<div class="back">
+<a href="c.html" class="btn">BACK</a>
+</div>
+
+</div>
+
+</body>
+</html>
